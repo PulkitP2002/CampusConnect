@@ -6,3 +6,6 @@ venv/
 __pycache__/
 *.py[cod]
 .DS_Store
+.agents/
+.claude/
+skills-lock.json
